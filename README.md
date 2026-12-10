@@ -141,15 +141,15 @@
 ***## API Base URL***
 
 
+## Live Demo
 
-***```text***
+The Employee Management System is successfully deployed on Render and accessible online.
 
-***http://localhost:8080***
+**Live Application:** https://employeemanagement-lme0.onrender.com
 
-***http://localhost:8080/api/employees***
+You can access the deployed application using the link above and explore its available features.
 
-
-***```***
+**Deployment Platform:** Render
 
 
 
